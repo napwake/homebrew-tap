@@ -3,28 +3,28 @@
 class KubectlNapwake < Formula
   desc "Find idle Kubernetes workloads, and pause and wake them with Napwake"
   homepage "https://github.com/napwake/napwake"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/napwake/napwake/releases/download/v0.2.0/kubectl-napwake-darwin-arm64.tar.gz"
-      sha256 "f9f23d2529f6b41998fe1ea0623f2b06183db269b754f7cfe3bfb668a7d88d84"
+      url "https://github.com/napwake/napwake/releases/download/v0.2.1/kubectl-napwake-darwin-arm64.tar.gz"
+      sha256 "806ad248312738b4d640b5fe63eea4bc49f935f2b9f58402c3c8ec26c01caef1"
     end
     on_intel do
-      url "https://github.com/napwake/napwake/releases/download/v0.2.0/kubectl-napwake-darwin-amd64.tar.gz"
-      sha256 "bf708701b3aa82967c5ab9750fb044e6bc715e8452e5dcfa646436e82f54efd2"
+      url "https://github.com/napwake/napwake/releases/download/v0.2.1/kubectl-napwake-darwin-amd64.tar.gz"
+      sha256 "47c9f8f460522577060ef10b3513253e70a4d61302c2d6abda52a9140e8e0766"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/napwake/napwake/releases/download/v0.2.0/kubectl-napwake-linux-arm64.tar.gz"
-      sha256 "f7d378276f91d2bc78ec75674c29bed2e8b995454f2ec65d52472ac436e6063e"
+      url "https://github.com/napwake/napwake/releases/download/v0.2.1/kubectl-napwake-linux-arm64.tar.gz"
+      sha256 "8fe6794040674b99a0c7a9f45898b62517719333ec635117b10467d0b33b575f"
     end
     on_intel do
-      url "https://github.com/napwake/napwake/releases/download/v0.2.0/kubectl-napwake-linux-amd64.tar.gz"
-      sha256 "bd1ec6f1490435b0465f3be9d5413c64f0496db054bc02d62e8243b97826ab9b"
+      url "https://github.com/napwake/napwake/releases/download/v0.2.1/kubectl-napwake-linux-amd64.tar.gz"
+      sha256 "3445f089e4353a7d54a2dec0a1344d8d3b12173bfbe1b76f3c5942bc6799594a"
     end
   end
 
